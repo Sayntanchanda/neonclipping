@@ -247,6 +247,6 @@ try {
     Write-Host "  SETUP FAIL HUA" -ForegroundColor Red
     Write-Host "  Wajah: $($_.Exception.Message)" -ForegroundColor Red
     Write-Host "  Log file: $log"
-    Write-Host "  Madad: ye log aur error kisi AI agent (Claude/ChatGPT) ko dikhao, ya GitHub pe issue kholo: github.com/iamajmeena/neonclipping"
+    Write-Host "  Madad: ye log aur error kisi AI agent (Claude/ChatGPT) ko dikhao, ya GitHub pe issue kholo: github.com/Sayntanchanda/neonclipping"
     exit 1
 }
